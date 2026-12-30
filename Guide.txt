@@ -1,0 +1,159 @@
+SMART AUTOMATIC IRRIGATION SYSTEM
+Project Guide
+==============================================
+
+1. INTRODUCTION
+
+This project is an automatic irrigation system made using Arduino UNO.
+It checks the moisture level of the soil through a soil moisture sensor.
+When the soil is detected as dry, the water pump starts automatically.
+When the soil is moist, the pump stops.
+
+2. COMPONENTS REQUIRED
+
+1. Arduino UNO
+   It is the main controller of the project. It reads the soil moisture
+   value and controls the pump, LEDs and buzzer.
+
+2. Soil Moisture Sensor (2-pin probe)
+   It detects the moisture level present in the soil.
+
+3. Soil Moisture Sensor Module (4-pin)
+   It connects the probe to the Arduino and provides the analog signal
+   that is read by the Arduino.
+
+4. Breadboard
+   It is used to arrange and connect the components.
+
+5. Red LED
+   It indicates that the soil is moist.
+
+6. Green LED
+   It indicates that the soil is dry.
+
+7. Resistors
+   They limit the current flowing through the LEDs.
+
+8. Transistor
+   It is used as an electronic switch to control the water pump.
+
+9. DC Water Pump
+   It supplies water to the plant when the soil is dry.
+
+10. Buzzer
+    It gives an audio indication when the soil is dry.
+
+11. Jumper Wires
+    They are used to connect the Arduino and other components.
+
+12. USB Cable
+    It is used to connect the Arduino UNO to a computer for uploading
+    the program and powering the board during setup.
+
+
+3. PIN CONNECTIONS
+
+Arduino UNO Pin       Component
+----------------------------------------------
+A0                    Sensor module analog output (AO)
+D13                   Transistor driver control for pump
+D12                   Red LED
+D11                   Green LED
+D10                   Buzzer
+
+The sensor module also requires VCC and GND connections.
+The LEDs are connected through resistors.
+The water pump is controlled using the transistor and should
+not be connected directly to an Arduino output pin.
+
+
+4. WORKING OF THE PROJECT
+
+1. The soil moisture probe detects the moisture present in the soil.
+2. The sensor module provides an analog output.
+3. Arduino reads this value through analog pin A0.
+4. The program compares the reading with the set threshold.
+5. According to the reading, Arduino controls the pump, LEDs and buzzer.
+6. The process repeats after every 500 milliseconds.
+
+
+5. OUTPUT CONDITIONS
+
+When the soil is dry (soil value >= 650):
+
+- Water Pump: ON
+- Green LED: ON
+- Red LED: OFF
+- Buzzer: ON
+
+When the soil is moist (soil value < 650):
+
+- Water Pump: OFF
+- Green LED: OFF
+- Red LED: ON
+- Buzzer: OFF
+
+
+6. PROCEDURE
+
+1. Keep the Arduino UNO, breadboard and other components ready.
+
+2. Connect the 2-pin soil moisture probe to its sensor module.
+
+3. Connect the sensor module analog output to Arduino pin A0.
+
+4. Connect the red LED to pin D12 through a resistor.
+
+5. Connect the green LED to pin D11 through a resistor.
+
+6. Connect the buzzer to pin D10.
+
+7. Connect the transistor driver control to pin D13 for
+   controlling the DC water pump.
+
+8. Check the component connections. The pump must be controlled
+   through the transistor driver, not directly by an Arduino pin.
+
+9. Open Arduino IDE and select Arduino UNO.
+
+10. Open the project program and upload it to the board.
+
+11. Open Serial Monitor and set the baud rate to 9600.
+
+12. Observe the sensor reading and the status printed on the
+    Serial Monitor.
+
+13. Check the system response for dry and moist soil conditions.
+
+
+7. IMPORTANT POINTS
+
+- The threshold used in the final program is 650.
+- A reading of 650 or above is treated as dry soil.
+- A reading below 650 is treated as moist soil.
+- The program assumes that a higher sensor reading indicates
+  drier soil.
+- Sensor readings can vary depending on the sensor and soil condition.
+- The pump is controlled through a transistor driver.
+- The program assumes that the pump driver turns ON when pin D13
+  is HIGH.
+- The buzzer remains ON while dry soil is detected.
+- The sensor is checked every 500 milliseconds.
+- The exact transistor pin arrangement and pump supply depend
+  on the components used. Check the component details before use.
+
+
+8. PROGRAM DETAILS
+
+Soil Sensor Input : A0
+Pump Control      : D13
+Red LED           : D12
+Green LED         : D11
+Buzzer            : D10
+Threshold         : 650
+Serial Baud Rate  : 9600
+Reading Interval  : 500 milliseconds
+
+
+==============================================
+END OF PROJECT GUIDE
