@@ -2,6 +2,16 @@
 
 An Arduino UNO based automatic irrigation system that monitors soil moisture and automatically controls a water pump. It uses a soil moisture sensor, LEDs, and a buzzer to indicate soil conditions and manage irrigation.
 
+## Project Images
+
+### Hardware Setup
+
+![Hardware Setup](Image_1.jpeg)
+
+### Circuit Design
+
+![Tinkercad Circuit](TinkerCad.png)
+
 ## About the Project
 
 The system checks the moisture level of the soil using a soil moisture sensor connected to Arduino UNO.
@@ -47,11 +57,11 @@ The system checks the moisture level of the soil using a soil moisture sensor co
 
 ## Repository Files
 
-- `Arduino Code.txt` – Arduino program for the system.
+- `Arduino Code.txt` – Arduino program.
 - `Connection_Map.txt` – Pin connections and circuit details.
 - `Guide.txt` – Project guide and working procedure.
 - `Image_1.jpeg` – Hardware setup.
-- `Tinkercad.png` – Circuit design.
+- `TinkerCad.png` – Circuit design.
 
 ## Software Used
 
@@ -63,4 +73,3 @@ The system checks the moisture level of the soil using a soil moisture sensor co
 **Platform:** Arduino UNO  
 **Project Type:** IoT / Automation  
 **Controller:** Arduino UNO
-
