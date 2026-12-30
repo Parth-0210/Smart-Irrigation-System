@@ -1,0 +1,60 @@
+SMART AUTOMATIC IRRIGATION SYSTEM
+Connection Map
+==============================================
+
+Arduino UNO Pin Connections
+----------------------------
+
+A0  -> Soil moisture sensor module analog output (AO)
+D13 -> Transistor driver control for water pump
+D12 -> Red LED
+D11 -> Green LED
+D10 -> Buzzer
+
+Other Connections
+-----------------
+
+Soil moisture probe -> 2-pin input of the soil moisture sensor module
+Sensor module VCC    -> Suitable supply
+Sensor module GND    -> GND
+Red LED              -> Arduino D12 through a current-limiting resistor
+Green LED            -> Arduino D11 through a current-limiting resistor
+Buzzer               -> Arduino D10
+Water pump           -> Controlled through the transistor driver
+                       (do not connect the pump directly to an Arduino pin)
+
+Working Logic
+-------------
+
+Soil sensor reading >= 650:
+- Pump ON
+- Green LED ON
+- Red LED OFF
+- Buzzer ON
+
+Soil sensor reading < 650:
+- Pump OFF
+- Green LED OFF
+- Red LED ON
+- Buzzer OFF
+
+Program Settings
+----------------
+
+Soil sensor input : A0
+Pump control      : D13
+Red LED           : D12
+Green LED         : D11
+Buzzer            : D10
+Threshold         : 650
+Serial baud rate  : 9600
+Reading interval  : 500 milliseconds
+
+Note
+----
+
+The pump is controlled through a transistor driver. The exact transistor
+pin arrangement and pump supply depend on the components used in the
+actual circuit. Check the component details before making connections.
+
+==============================================
