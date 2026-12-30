@@ -70,6 +70,6 @@ The system checks the moisture level of the soil using a soil moisture sensor co
 
 ## Project Details
 
-**Platform:** Arduino UNO  
+**Platform:** Arduino IDE  
 **Project Type:** IoT / Automation  
 **Controller:** Arduino UNO
