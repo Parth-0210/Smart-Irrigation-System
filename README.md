@@ -6,7 +6,7 @@ An Arduino UNO based automatic irrigation system that monitors soil moisture and
 
 ### Hardware Setup
 
-![Hardware Setup](Image_1.jpeg)
+![Hardware Setup](Image1.jpeg)
 
 ### Circuit Design
 
